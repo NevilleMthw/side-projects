@@ -1,0 +1,5 @@
+image_id,processing_time_ms,confidence_score,error_flag
+synth_001,120,0.98,False
+synth_002,135,0.85,False
+synth_003,,,True
+synth_004,110,0.92,False
